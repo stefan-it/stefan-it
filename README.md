@@ -111,6 +111,8 @@ Latest news of new language models, PRs and many more!
 
 ### 📃 Publications
 
+* Michael Fromm, Abbas Khan, Alex Jude, Stefan Schweter, Sarandeep Singh, Severine Habert, Ashton Sharabiani, Will Jennings and Yev Meyer. [Nemotron-Personas-Germany: Synthetic Personas Aligned to Real-World Distributions for Germany](https://huggingface.co/datasets/nvidia/Nemotron-Personas-Germany).
+
 * Raphael Schmitt and Stefan Schweter. [SindBERT, the Sailor: Charting the Seas of Turkish NLP](https://arxiv.org/abs/2510.21364) was accepted at [SIGTURK 2026 Workshop](https://sigturk.github.io/workshop2026-accepted-papers/).
 
 * Lukas Thoma, Ivonne Weyers, Erion Çano, Stefan Schweter, Jutta L Mueller and Benjamin Roth. [CogMemLM: Human-Like Memory Mechanisms Improve Performance and Cognitive Plausibility of LLMs](https://aclanthology.org/2023.conll-babylm.15/). In Proceedings of the BabyLM Challenge at the 27th Conference on Computational Natural Language Learning (CoNLL 2023).
