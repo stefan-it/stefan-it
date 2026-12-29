@@ -9,6 +9,8 @@ libraries and love contributing to various open source projects.
 
 Latest news of new language models, PRs and many more!
 
+* 29.12.2026: Who needs attention? 😉 [Zeitunks-LM](https://huggingface.co/stefan-it/zeitunks-lm-v1) is an attention free KronLSTM encoder (BiXL-Kron) trained on historical German newspapers and texts. Have fun with the [NER playground](https://huggingface.co/spaces/stefan-it/zeitungs-ner-spielwiese) and check out the [model collection](https://huggingface.co/collections/stefan-it/zeitunks-lm-historical-german-ner-models)!
+
 * 30.09.2026: Expect some new upcoming xLSTM models very soon!
 
 <details>
