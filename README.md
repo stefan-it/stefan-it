@@ -9,7 +9,10 @@ libraries and love contributing to various open source projects.
 
 Latest news of new language models, PRs and many more!
 
-* 30.09:2026: Expect some new upcoming xLSTM models very soon! 
+* 30.09.2026: Expect some new upcoming xLSTM models very soon!
+
+<details>
+<summary>Older news (2020–2025)</summary>
 
 * 28.10.2025: I've started a new project: the first [German nanochat model](https://github.com/stefan-it/nanochat-german)!
 
@@ -108,6 +111,8 @@ Latest news of new language models, PRs and many more!
 * 18.08.2020: French BERT model, trained on Historical newspapers from Europeana:
   find the model [here](https://huggingface.co/dbmdz/bert-base-french-europeana-cased)
   and the corresponding repository [here](https://github.com/stefan-it/europeana-bert).
+
+</details>
 
 ### 📃 Publications
 
